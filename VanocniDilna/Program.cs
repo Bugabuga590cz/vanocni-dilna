@@ -38,5 +38,12 @@ class Program
                 Console.WriteLine($"- {dar}");
             }
         }
+        
+        Console.WriteLine($"Celkový počet dárků: {darky.Count}");
+
+        // Zastavení konzole před zavřením okna
+        Console.WriteLine();
+        Console.WriteLine("Stisknutím klávesy Enter ukončíte program...");
+        Console.ReadLine();
     }
 }
